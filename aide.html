@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Comment aider - Agape Orphelinat (Syfoev)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffdbd0",
+                        "inverse-on-surface": "#eff0ff",
+                        "on-primary-fixed": "#390c00",
+                        "on-secondary-fixed": "#171b2b",
+                        "on-secondary-container": "#606376",
+                        "outline-variant": "#e1bfb5",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#594139",
+                        "surface-container": "#ebedff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#dee1f8",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#59d5fb",
+                        "tertiary": "#00677e",
+                        "on-primary-container": "#5f1900",
+                        "inverse-primary": "#ffb59d",
+                        "surface-container-low": "#f3f2ff",
+                        "secondary": "#5a5d70",
+                        "primary-fixed-dim": "#ffb59d",
+                        "on-tertiary-fixed": "#001f28",
+                        "surface-bright": "#faf8ff",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d6d9ef",
+                        "on-secondary-fixed-variant": "#424658",
+                        "tertiary-container": "#00a7cb",
+                        "surface": "#faf8ff",
+                        "primary-container": "#ff6b35",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "on-primary-fixed-variant": "#832600",
+                        "inverse-surface": "#2c3041",
+                        "outline": "#8d7168",
+                        "on-background": "#171b2b",
+                        "secondary-container": "#dee1f8",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#003744",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#171b2b",
+                        "surface-container-highest": "#dee1f8",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e4e7fe",
+                        "tertiary-fixed": "#b5ebff",
+                        "background": "#faf8ff",
+                        "surface-variant": "#dee1f8",
+                        "surface-tint": "#ab3500",
+                        "secondary-fixed-dim": "#c2c5db",
+                        "primary": "#ab3500"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-header {
+            background: rgba(250, 248, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 left-0 w-full z-50 glass-header">
+<nav class="max-w-screen-2xl mx-auto px-8 py-6 flex justify-between items-center">
+<div class="text-2xl font-display font-bold tracking-tighter text-primary">
+           
+     Orphelinat SYFOEV
+            </div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-orange-700 dark:text-orange-400 border-b-2 border-orange-600 pb-1 hover:text-orange-500 transition-all duration-300" href="vue-ensemble.html">Accueil</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="propos.html">À propos</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="lesenfants.html">Les Enfants</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="aide.html">Comment aider</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="centre.html">Centre</a>
+</div>
+<a href="don.html" class="signature-gradient text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg hover:shadow-orange-200/50 transition-all active:scale-95 inline-block text-center">
+    Faire un Don
+</a>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[716px] flex items-center overflow-hidden px-8 py-20">
+<div class="max-w-screen-2xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="z-10 space-y-8">
+<h1 class="text-6xl md:text-7xl font-display font-extrabold tracking-tighter leading-tight text-on-surface">
+                        Chaque geste <br/><span class="text-primary">construit un avenir</span>
+</h1>
+<p class="text-xl text-on-surface-variant leading-relaxed max-w-lg">
+                        Votre engagement est le moteur de notre mission au Cameroun. Ensemble, nous transformons des vies précaires en destins porteurs d'espoir grâce à une solidarité concrète et transparente.
+                    </p>
+<div class="flex gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-xl font-bold text-lg hover:shadow-xl transition-all" href="aide.html">Découvrir comment agir</a>
+</div>
+</div>
+<div class="relative h-[500px] md:h-[600px] rounded-2xl overflow-hidden shadow-2xl rotate-2">
+<img src="img_syfoev/don.jpeg" alt="">
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+</div>
+<!-- Decorative Elements -->
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+</section>
+<!-- Section: Modes d'Action -->
+<section class="py-24 px-8 bg-surface-container-low" id="action">
+<div class="max-w-screen-2xl mx-auto">
+<div class="mb-16">
+<h2 class="text-4xl font-display font-bold tracking-tight text-on-surface mb-4">Modes d'Action</h2>
+<div class="w-24 h-1 bg-primary"></div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+<!-- Don Ponctuel -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 group">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">account_balance_wallet</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Don Ponctuel</h3>
+<p class="text-on-surface-variant mb-6 text-sm leading-relaxed">Soutenez nos projets urgents via une plateforme 100% sécurisée. Chaque euro est directement réinvesti sur le terrain.</p>
+<a class="text-primary font-bold flex items-center gap-2 text-sm uppercase tracking-wider" href="#">Donner maintenant <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+<!-- Bénévolat -->
+<div class="bg-surface-container-lowest p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 group">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl">groups</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Bénévolat</h3>
+<p class="text-on-surface-variant mb-6 text-sm leading-relaxed">Participez à la vie du campus. Vos compétences (enseignement, santé, logistique) sont une richesse inestimable.</p>
+<a class="text-primary font-bold flex items-center gap-2 text-sm uppercase tracking-wider" href="#">Nous rejoindre <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Impact du Don -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-screen-xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-display font-bold text-on-surface mb-4">L'Impact de votre Générosité</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Visualisez concrètement comment vos contributions changent la donne pour les enfants d'Agape.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-12">
+<div class="flex flex-col items-center text-center p-6 border-b-4 border-primary/20 hover:border-primary transition-all bg-surface-container-low rounded-t-2xl">
+<span class="text-5xl font-extrabold text-primary mb-2">15000fcfa</span>
+<span class="text-sm font-bold uppercase tracking-tighter text-secondary mb-6">Un geste essentiel</span>
+<div class="w-full h-40 rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A warm, brightly lit kitchen scene showing a variety of fresh, local Cameroonian ingredients like grains, vegetables, and fruit. The lighting is clean and professional, giving a sense of nutrition and care. This editorial-style photograph reflects the tangible impact of small donations on providing healthy meals for children, set against the organization's warm and sophisticated brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUMhchUtpxvnrt_jRlRACIyvZWPVXzBpkIDQK9yala1mmNAYLyRynPqAc7z2tbl27K3rzhIBbMZEl4k6DmC9ILKr4niQvhCF1wPpJnKM37WnKLnTRxY9oB6MFJyacjjgt157pnPXODAdSzeLW2nl1QqDWGy4Aaxm8giYYRk5Yjf-Ca7lOY_JFc_7V8XyVMhTxJr6Ivl6-PtBE9jy-Ym2XiLLiDb3GxTsB0u-4zj9NYPlge2TsVTI5_0YyurD_rf-UZHarhJ74yuAI"/>
+</div>
+<p class="text-on-surface font-medium italic">"Repas complets et nutritifs pour un enfant pendant une semaine entière."</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 border-b-4 border-primary/20 hover:border-primary transition-all bg-surface-container-low rounded-t-2xl">
+<span class="text-5xl font-extrabold text-primary mb-2">50000fcfa</span>
+<span class="text-sm font-bold uppercase tracking-tighter text-secondary mb-6">Investir dans le savoir</span>
+<div class="w-full h-40 rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A neat, organized collection of school supplies including notebooks, pencils, and backpacks, arranged in an aesthetic, minimalist composition. The lighting is bright and optimistic, emphasizing the power of education. The image evokes a feeling of readiness and future potential, aligned with the Agape Orphelinat's mission to provide a better life for children through community support." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEwzW5bG30DmIZCyVtghBOGtHumWxTvGYxLhHrWjTS7Gp3MuNZaJJVNwlUqNrkgck8Kl11SGnyAlzY_DBNccaUymFqrUEqfeHOxgp0S8gfpGrx-YoFmIZtnDphM5cixyHbKkfodXd4J9SSWSzD5vzqoaDSS-xiasCAlNli3s6lkRDMPC2pZ-n6X9TZJTaNyUgA8q_rP56pWaNh-tRkkNqOBposE-7hIr9r6IwEZRtAQREHr-8mjpgYjiFMYNk3wPuRZIpw7RGP0Yw"/>
+</div>
+<p class="text-on-surface font-medium italic">"Kit complet de fournitures scolaires pour toute une année académique."</p>
+</div>
+<div class="flex flex-col items-center text-center p-6 border-b-4 border-primary/20 hover:border-primary transition-all bg-surface-container-low rounded-t-2xl">
+<span class="text-5xl font-extrabold text-primary mb-2">25000fcfa</span>
+<span class="text-sm font-bold uppercase tracking-tighter text-secondary mb-6">Soin et Sécurité</span>
+<div class="w-full h-40 rounded-lg overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="A clean, modern medical setting in a community center, showing high-quality healthcare supplies and a professional atmosphere. The lighting is soft and high-key, highlighting the organization's commitment to the well-being and medical safety of the children. The visual narrative is one of professional care and radical transparency, consistent with a premium humanitarian brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCslgAq9TCk6zLmY41n1T0ULIU828dctkahP5BE3gwGGeN6mzA7PhWzhqb920P64mOzDWqkoX5DKmQZT3cRbzG_thk5NPI4OA24hRmX9PrH5uia_42KQ8DZT8XN4k-Q7JHnXkZSyXVpGVssT6lEhX5wtou1p4de4N4B5wnRhCI-U-HBcD0X6uvhR4pIbvf-arlwaUGG-SZfxQMzQzNqhL6WEK9o6voB7EV5pgnEQZKfF4P_fTO_-103wdW-iGW59T7xlys0iaCWbzg"/>
+</div>
+<p class="text-on-surface font-medium italic">"Prise en charge médicale complète et vaccins pour trois enfants."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Transparence -->
+<section class="py-24 px-8 bg-inverse-surface text-inverse-on-surface relative overflow-hidden">
+<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row items-center gap-16 relative z-10">
+<div class="md:w-1/2">
+<h2 class="text-5xl font-display font-bold mb-8 leading-tight">Transparence &amp; <br/><span class="text-primary-container">Rigueur Financière</span></h2>
+<p class="text-xl opacity-90 leading-relaxed mb-8">
+                        Chez Syfoev, chaque don est un contrat de confiance. Nous nous engageons à une traçabilité totale : 90% des fonds collectés vont directement aux programmes de terrain.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">verified</span>
+<div>
+<h4 class="font-bold text-lg">Audit Annuel</h4>
+<p class="text-sm opacity-75">Nos comptes sont certifiés par des organismes indépendants chaque année.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-container">analytics</span>
+<div>
+<h4 class="font-bold text-lg">Impact mesurable</h4>
+<p class="text-sm opacity-75">Chaque projet fait l'objet d'un rapport de performance accessible à tous les donateurs.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 w-full">
+<div class="bg-white/5 backdrop-blur-md p-10 rounded-3xl border border-white/10">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-2xl font-bold">Rapports Financiers</h3>
+<span class="material-symbols-outlined">folder_zip</span>
+</div>
+<ul class="space-y-6">
+<li class="flex justify-between items-center pb-4 border-b border-white/10 hover:bg-white/5 transition-colors p-2 rounded">
+<span>Rapport Annuel 2023.pdf</span>
+<button class="text-primary-container font-bold underline">Télécharger</button>
+</li>
+<li class="flex justify-between items-center pb-4 border-b border-white/10 hover:bg-white/5 transition-colors p-2 rounded">
+<span>Audit Impact Social 2023.pdf</span>
+<button class="text-primary-container font-bold underline">Télécharger</button>
+</li>
+<li class="flex justify-between items-center hover:bg-white/5 transition-colors p-2 rounded">
+<span>Plan d'Action 2024.pdf</span>
+<button class="text-primary-container font-bold underline">Télécharger</button>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Background abstraction -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-primary/10 -skew-x-12 translate-x-1/2"></div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-32 px-8 bg-primary-container text-on-primary-container text-center">
+<div class="max-w-4xl mx-auto space-y-10">
+<h2 class="text-5xl md:text-7xl font-display font-extrabold tracking-tighter">Rejoignez la chaîne de solidarité</h2>
+<p class="text-2xl font-medium opacity-90 leading-relaxed">
+                    Aujourd'hui, vous avez le pouvoir de changer une trajectoire. Devenez un acteur du changement au Cameroun.
+                </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-on-primary-container text-primary-container px-10 py-5 rounded-xl font-bold text-xl hover:scale-105 transition-all shadow-xl">
+                        Faire un don maintenant
+                    </button>
+<button class="border-2 border-on-primary-container px-10 py-5 rounded-xl font-bold text-xl hover:bg-on-primary-container hover:text-primary-container transition-all">
+                        Devenir bénévole
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface w-full px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex flex-col gap-4">
+<div class="text-xl font-display font-bold text-primary dark:text-primary-fixed">Orphelinat SYFOEV</div>
+<p class="font-body text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant">
+                © 2024 Orphelinat Syfoev. Tous droits réservés. Transparence et Impact au Cameroun.
+            </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-body text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Politique de Confidentialité</a>
+<a class="font-body text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Conditions d'Utilisation</a>
+<a class="font-body text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Rapports Annuels</a>
+<a class="font-body text-label-md text-on-surface-variant dark:text-on-secondary-fixed-variant hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Contact</a>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.bg-surface-container-lowest').forEach(el => {
+            el.classList.add('opacity-0', 'translate-y-10', 'transition-all', 'duration-700');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

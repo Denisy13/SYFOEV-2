@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Découvrir le centre -  Orphelinat (Syfoev)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#ffdbd0",
+                        "inverse-on-surface": "#eff0ff",
+                        "on-primary-fixed": "#390c00",
+                        "on-secondary-fixed": "#171b2b",
+                        "on-secondary-container": "#606376",
+                        "outline-variant": "#e1bfb5",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#594139",
+                        "surface-container": "#ebedff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#dee1f8",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#59d5fb",
+                        "tertiary": "#00677e",
+                        "on-primary-container": "#5f1900",
+                        "inverse-primary": "#ffb59d",
+                        "surface-container-low": "#f3f2ff",
+                        "secondary": "#5a5d70",
+                        "primary-fixed-dim": "#ffb59d",
+                        "on-tertiary-fixed": "#001f28",
+                        "surface-bright": "#faf8ff",
+                        "on-secondary": "#ffffff",
+                        "surface-dim": "#d6d9ef",
+                        "on-secondary-fixed-variant": "#424658",
+                        "tertiary-container": "#00a7cb",
+                        "surface": "#faf8ff",
+                        "primary": "#ab3500",
+                        "primary-container": "#ff6b35",
+                        "on-tertiary-fixed-variant": "#004e60",
+                        "on-primary-fixed-variant": "#832600",
+                        "inverse-surface": "#2c3041",
+                        "outline": "#8d7168",
+                        "on-background": "#171b2b",
+                        "secondary-container": "#dee1f8",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#003744",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#171b2b",
+                        "surface-container-highest": "#dee1f8",
+                        "on-error-container": "#93000a",
+                        "surface-container-high": "#e4e7fe",
+                        "tertiary-fixed": "#b5ebff",
+                        "background": "#faf8ff",
+                        "surface-variant": "#dee1f8",
+                        "surface-tint": "#ab3500",
+                        "secondary-fixed-dim": "#c2c5db"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "display": ["Plus Jakarta Sans"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .glass-header { backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+        .hero-gradient { background: linear-gradient(to right, rgba(171, 53, 0, 0.9), rgba(255, 107, 53, 0.7)); }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 glass-nav shadow-sm dark:shadow-none transition-all duration-300">
+<nav class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-extrabold tracking-tighter text-orange-700 dark:text-orange-500 font-display">SYFOEV</div>
+<div class="hidden md:flex items-center space-x-8 font-['Plus_Jakarta_Sans'] font-medium text-sm tracking-tight">
+<a class="text-orange-700 dark:text-orange-400 border-b-2 border-orange-600 pb-1 hover:text-orange-500 transition-all duration-300" href="vue-ensemble.html">Accueil</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="propos.html">À propos</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="lesenfants.html">Les Enfants</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="aide.html">Comment aider</a>
+<a class="text-slate-700 dark:text-slate-300 hover:text-orange-500 transition-all duration-300 hover:scale-105" href="#">Actualités</a>
+
+</div>
+
+<a href="don.html" class="signature-gradient text-white px-6 py-2.5 rounded-xl font-semibold text-sm shadow-lg hover:shadow-orange-200/50 transition-all active:scale-95 inline-block text-center">
+    Faire un Don
+</a>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center px-8 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A wide panoramic view of a modern and clean orphanage campus in a lush green environment. The architecture is professional with warm wooden accents and large windows that reflect the bright morning sun. Children are seen in the distance playing safely in a well-maintained courtyard, surrounded by tropical palm trees under a clear blue sky. The lighting is soft and golden, emphasizing a peaceful and dignified atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCD6HK0Yi634yk85E6M8T1Epf3RtxyWj40YetSDnzALZ8JdxsjwJO-XmUy2kS7SQxIjLa46Uh4ruDWs9NNjI8G1BowgnVVIPudwJpTfXzzb4E2EJN27WprQph6simy1I4boyzK9fL8p9_2iX4IcD-2YYZCVEyvetx5AuJ3_7DL2WkQ8K0XjkeYr-N736OWYhxZ6RFD-SZkDqyivZtXpcbCA3l1_HkEJAdAUI5olcfmb6NRRAR4fST2b4L-GeFnkgckW2C5mSfA9wFY"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-surface/90 via-on-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/20 text-primary-fixed border border-primary/30 mb-6 font-semibold tracking-wide uppercase text-xs">Notre campus à PK13</span>
+<h1 class="text-6xl md:text-8xl font-display font-extrabold text-white tracking-tighter leading-tight mb-8">
+                    Un havre de paix <br/>à pk13.
+                </h1>
+<p class="text-xl md:text-2xl text-white/90 leading-relaxed max-w-2xl font-light">
+                    Plus qu'un orphelinat, Syfoev est un écosystème conçu pour la dignité. Chaque brique a été posée avec l'intention d'offrir sécurité, éducation et chaleur humaine à nos enfants.
+                </p>
+</div>
+</section>
+<!-- Section "Visite Virtuelle" -->
+<section class="py-32 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-20">
+<div class="max-w-2xl">
+<h2 class="text-4xl md:text-5xl font-display font-bold text-on-surface tracking-tight mb-6">Explorez nos espaces de vie</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed">Nous privilégions des environnements spacieux et ordonnés, car un cadre de vie sain est le premier pas vers une reconstruction psychologique solide.</p>
+</div>
+<div class="flex gap-4">
+<button class="p-3 rounded-full bg-surface-container-highest text-primary hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="p-3 rounded-full bg-surface-container-highest text-primary hover:bg-primary hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid / Asymmetric Layout for Spaces -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 h-auto">
+<div class="md:col-span-7 group cursor-pointer">
+<div class="relative h-[500px] overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A clean and brightly lit classroom within the orphanage, featuring modern desks and chairs arranged for collaborative learning. The walls are decorated with educational posters and colorful children's art projects. Large windows allow natural light to flood the room, showing a view of the garden outside. The atmosphere is quiet, professional, and conducive to study, reflecting a high standard of educational care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtr5k18PSeYt0IF9OwKjnvY9bGKQTVgGgVe7CqeCMeGwVGC4H3s7aI1aV6V7VtX16F4f7kN-NPEyfEove5yODWeT-sSh7P-ZldKTN1o4-bV0vLEpm5SnvqP1iq_7zhRmPlV-pdaHgGCZvIWuSnVt3mLlZL-5GwadO-conA3BuLYpxqSK6PrrKsVffEkxoT3f8sWbqpmyeC9uxu2jvaadaCIpHo5-4lqfbmHy2g_DAhtH-RBQilptADMJ8Nya-9a57_IFG1-GSF_rU"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent">
+<h3 class="text-2xl font-bold text-white mb-2">Salles de classe</h3>
+<p class="text-white/80">Un environnement moderne pour un apprentissage d'excellence.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 grid grid-rows-2 gap-8">
+<div class="relative group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene and cozy dormitory room for children, featuring well-made beds with fresh, colorful linens. The room is exceptionally clean and organized, with small personal cubbies for belongings. Soft afternoon light creates a warm and safe feeling. The floor is tiled and shining, emphasizing the high hygiene standards of the center. The mood is peaceful, safe, and nurturing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU4BBaduyuoAp_Gf2Zv7VNvbuEGLkp4ysz29PmAlp7OENGNbEbpH1DOiROrzVFyvx0_CZxwcmTM1enD3DsgURERHhcLuKV-nBUSMqaav18z4YZYjqYmyMreIJy_y4Zi7wHtLNO6gpJmcDFA1ohgtRECRJMj2N7x2uhc5SmDEkfA7daHTcu9l-QTKoeEfRAQK6x344RnajLdsuQ33dNYAOCLTN-o1odnBY-0Fye7xtY4PEYv82oRShgGLK97goFpRbmKvhe05YmYd4"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
+<h3 class="text-xl font-bold text-white">Dortoirs apaisants</h3>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-xl bg-surface-container-lowest shadow-sm">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A vibrant outdoor playground area with modern and safe play equipment like swings and slides. The ground is covered with soft safety material, surrounded by manicured lawns and shade-providing trees. Children can be seen laughing and playing in the distance. The lighting is bright and cheerful, highlighting the joy and freedom available to the residents of the orphanage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcDdSe5tMoSyI50ZhBE8LHJow0ylb8iarrbpSugW1YhK1gPEhyCiVA8a9XOOBZdSgYpXrG6KYmTecH_w3w5cSz4MWAToBbGXK3eS_aUl35MStJSzAXONFkkayno2xlAY6rHA2oj1TF3D8Q0mlAe5CTLsJ3KqAxUHQh-a1a-s8h3U1cdod1YhWBa1ragv-sUIUlJw38usUbvhngB7DPOHZuVeaqPMrpR3HRFHd7fM7L0vuqBFjFhc-N8z43czYexsbmjZjDmH-J4j8"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/80 to-transparent">
+<h3 class="text-xl font-bold text-white">Espaces de jeux</h3>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section "Notre Équipe" -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container-low rounded-xl overflow-hidden relative z-10">
+<img class="w-full h-full object-cover" data-alt="A professional portrait of a kind-faced African woman educator at the orphanage. She is wearing a clean, modern uniform and has a warm, sincere smile. The background is a softly blurred office or library setting, suggesting a professional yet caring work environment. The lighting is natural and flattering, emphasizing her trustworthy and compassionate expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuVWz6fbRMh9wSTvokpEH2CTT3MY5OQFShc8nrdKvq4G23cfQGLJ5zi1ibfatml9xCJY1O2t2Wa4PSxWBeaanhx1pWDALQcrEA28z6daIneKNfbmlBNdUMvn7UcpYNagoGD87GMZ_xt9SJO2Y0MObhTvQo6Sl41IwcnR14ajWqs9Tr3960zd_3M1C2582bi1pPlSzJNoXjm0h9NrVLzZ7rQ7UtpxdhQA9OfEEsiJjcXRs56YPA3NT1yUIvMmLajWwORW4atxM-d4I"/>
+</div>
+<div class="absolute -bottom-10 -right-10 w-64 h-64 bg-primary/10 rounded-full blur-3xl z-0"></div>
+<div class="absolute -top-10 -left-10 w-48 h-48 bg-tertiary-container/10 rounded-full blur-3xl z-0"></div>
+</div>
+<div>
+<h2 class="text-4xl md:text-5xl font-display font-bold text-on-surface tracking-tight mb-8">Les visages de l'espoir</h2>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-10">
+                            Notre personnel n'est pas seulement qualifié ; il est dévoué. Médecins, psychologues et éducateurs travaillent en synergie pour offrir un suivi individualisé à chaque enfant.
+                        </p>
+<div class="space-y-8">
+<div class="flex items-start gap-6 p-6 rounded-xl bg-surface-container-lowest transition-all hover:translate-x-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="medical_services">medical_services</span>
+<div>
+<h4 class="font-bold text-lg text-on-surface">Santé &amp; Bien-être</h4>
+<p class="text-on-surface-variant">Une équipe soignante présente 24h/24 pour le suivi médical et nutritionnel.</p>
+</div>
+</div>
+<div class="flex items-start gap-6 p-6 rounded-xl bg-surface-container-lowest transition-all hover:translate-x-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="psychology">psychology</span>
+<div>
+<h4 class="font-bold text-lg text-on-surface">Accompagnement Psychologique</h4>
+<p class="text-on-surface-variant">Un soutien émotionnel continu pour aider à surmonter les traumatismes passés.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section "Vie au Centre" -->
+<section class="py-32 px-8 bg-on-surface">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-display font-bold text-white tracking-tight mb-6">Chaque jour est une victoire</h2>
+<p class="text-lg text-white/60 max-w-2xl mx-auto">Découvrez les moments de partage, d'apprentissage et de joie qui rythment le quotidien de nos protégés.</p>
+</div>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img class="w-full" data-alt="A candid photo of a group of children laughing together during an outdoor meal at the orphanage. They are sitting at a clean wooden table under a shaded veranda. The food is nutritious and beautifully presented. The children look healthy, happy, and well-cared for. Sunlight filters through the leaves of nearby trees, creating a dappled light effect that adds to the warmth of the scene." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAluKF8-bhmugT5Eb5KJ_o53tbwEemBjGk3JjwdsK_TQN4Kywo98hGxlQAlMf8Milt9_YB62kCb27uAI0W0VvD2Fl5JekBQFTfHspWqiTHc_I8YCUCwEQjkdIaHVxFnbb3BiqS4WvvoyLSfxdSTfHirgyKUinnK5LdgUhFGOGyao4pwdfOYTJGq0KEWYKIZ7J1cgTb3quMYMTxabbokbHQCeF-y626Nxx12cZ6TnI7jfgRlOWNb5eIEPKUhRzLW_CUHK_cFWmLNkM8"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img class="w-full" data-alt="A beautiful shot of a child reading a book in a sunlit corner of the orphanage library. The shelves are full of books and the child is deeply focused. The lighting is soft and educational, emphasizing a culture of learning and individual growth. The surrounding environment is quiet, clean, and organized." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4ATOMR2mxfj-TACNJIuv0_sRIN5HCY8DbIMp8Kn6m-6ukYkYs509MHil72GtEf399UfMaYJKdL_2X-kI0coEJgLijS27r-B3PTS2yJFGwhmkNWRMXOcPtp6mSNC-MTIkExcPbMMvW80B8-Lnsz1XcjBNaQBYevcBg3hOfcEqg6i7H3wCr3XpILmqleF-d5Dq2Y9STjvPc3qTa_XH9g-MqcXA0i5xK53m-j_9_2IPy0YR1ffmwKsc5ID0MzQWpjCng8MXU6vG8YCw"/>
+</div>
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img class="w-full" data-alt="A group of children and staff engaging in a creative art session, with tables covered in paints, brushes, and colorful canvases. Everyone is smiling and focused on their work. The room is large and airy with high ceilings. The mood is one of creative expression and community joy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq_HllJz4xfHSIfH5yyC1dugKRxEHOH2JF51n8M85ANKq5dxOl_toT4bIOwlKPl7eInHgsa_KWmq8kOwuioYlPV713tiFpeQOALraBt8fNIuKGG4YV4v_ozy-4xVbVl6cZi0wHR9mGb3blwwbZXt9SioCERfdVtDR3SqUitSvpIL7UAWyI88Sx9autLQJWNlSgNzgpk6fyZpDYi0mxlFjNjXnBYdgNGypyZ3kn8DGsccOVVDeIOQR-LjhTBKa3P_JgPKp0nOVSA-E"/>
+</div>
+<div class="break-inside-avoid relative group rounded-xl overflow-hidden">
+<img class="w-full" data-alt="A scene of children engaged in a sports activity on a green field. They are wearing colorful jerseys and running with excitement. The background shows the modern buildings of the orphanage. The lighting is high-key and energetic, reflecting physical health and active play." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmoefvcaEyAWiex8SJteOz0LRu6U2wy7V6IUJq3dmKcCk1Bi6SI65yrgsb8zKOSfB5fInnDXfPPK6bEmsyvv9IOxbTebPYGkXvdnzx7MdOFvTwji9lTjTHpqdpApSJQhBQy2_DmN9wd1zbHTOWAqcwS7TQrU96atQ8EyRnpwRTcsYxrxTYurf93pMz87P-dc5zIvLhVpcJIc09cNtv7m__2DfJwIVLZipRrcKwlQhWc_5Ss9mkKxQFJtMvJjsVYUX4HQwJu4NoQ0Q"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section "Localisation & Contact" -->
+<section class="py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div class="bg-surface-container-high rounded-3xl p-12 h-full flex flex-col justify-between">
+<div>
+<h2 class="text-4xl font-display font-bold text-on-surface mb-8">Nous rendre visite</h2>
+<p class="text-lg text-on-surface-variant mb-12">Le centre est ouvert aux parrains et donateurs sur rendez-vous pour garantir la tranquillité des enfants.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Adresse</p>
+<p class="text-on-surface-variant">Quartier PK13, Douala, Cameroun</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Email</p>
+<p class="text-on-surface-variant">contact@sifoev-orphelinat.org</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<div>
+<p class="font-bold text-on-surface">Téléphone</p>
+<p class="text-on-surface-variant">+237 6XX XX XX XX</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16">
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold flex items-center justify-center gap-3 hover:opacity-90 transition-all">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+                                Planifier une visite
+                            </button>
+</div>
+</div>
+
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6 bg-surface-container-low dark:bg-inverse-surface">
+<div class="text-xl font-display font-bold text-primary dark:text-primary-fixed">
+             Orphelinat Sifoev
+        </div>
+<div class="flex flex-wrap justify-center gap-8 text-on-surface-variant dark:text-on-secondary-fixed-variant font-body text-label-md">
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Politique de Confidentialité</a>
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Conditions d'Utilisation</a>
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Rapports Annuels</a>
+<a class="hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Contact</a>
+</div>
+<div class="text-on-surface-variant dark:text-on-secondary-fixed-variant font-body text-label-md text-center md:text-right">
+            © 2026 Orphelinat (Syfoev). Tous droits réservés. Transparence et Impact au Cameroun.
+        </div>
+</footer>
+<script>
+        // Micro-interactions and subtle scroll effects
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('translate-y-10', 'opacity-0');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section').forEach(section => {
+                section.classList.add('transition-all', 'duration-1000', 'ease-out');
+            });
+        });
+    </script>
+</body></html>
